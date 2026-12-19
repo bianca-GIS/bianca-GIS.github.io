@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bianca P. | GIS Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1f2933;
+      background: #f7f7f5;
+      line-height: 1.6;
+    }
+
+    a { color: #1d6f5f; }
+
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    header { padding: 72px 0 48px; border-bottom: 1px solid #e2e2de; }
+    header h1 { font-size: 2.4rem; font-weight: 700; }
+    header .tagline { font-size: 1.15rem; color: #52606d; margin-top: 4px; }
+    header .bio { max-width: 640px; margin-top: 20px; }
+    .links { margin-top: 20px; display: flex; gap: 20px; flex-wrap: wrap; }
+    .links a { font-weight: 600; text-decoration: none; }
+    .links a:hover { text-decoration: underline; }
+
+    /* Projects */
+    section { padding: 48px 0; }
+    section h2 { font-size: 1.4rem; margin-bottom: 24px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e2e2de;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      background: #dfe6e3;
+      display: block;
+    }
+    .card .body { padding: 18px; flex: 1; display: flex; flex-direction: column; }
+    .card h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .card p { font-size: 0.95rem; color: #52606d; flex: 1; }
+    .tags { margin: 12px 0; display: flex; gap: 6px; flex-wrap: wrap; }
+    .tags span {
+      font-size: 0.75rem;
+      background: #eef3f1;
+      color: #1d6f5f;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .card .more { font-size: 0.9rem; font-weight: 600; }
+
+    /* Skills */
+    .skills { display: flex; gap: 10px; flex-wrap: wrap; }
+    .skills span {
+      background: #fff;
+      border: 1px solid #e2e2de;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      padding: 32px 0 48px;
+      border-top: 1px solid #e2e2de;
+      color: #7b8794;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <h1>Bianca Peura </h1>
+      <p class="tagline">GIS Analyst · Geography &amp; Economics, UMass Amherst</p>
+      <p class="bio">
+        <!-- Write 2-3 sentences in your own voice. Example below — change it. -->
+        I make maps and spatial models that answer practical questions using Python, R, ArcGIS, and QGIS.
+      </p>
+      <div class="links">
+        <a href="bianca.w.peura@gmail.com">Email</a>
+        <a href="https://github.com/bianca-GIS">GitHub</a>
+        <a href="https://www.linkedin.com/in/bianca-p-264775297/">LinkedIn</a>
+        <a href="resume.pdf">Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section>
+      <h2>Projects</h2>
+      <div class="grid">
+      
+        <div class="card">
+          <img src="images/rent-transit.png" alt="Map of rent and transit access in Boston neighborhoods">
+          <div class="body">
+            <h3>Rent vs. Transit Access in Boston</h3>
+            <p>How transit access relates to rent in Mission Hill, Roxbury, Dorchester, and Fenway.</p>
+            <div class="tags"><span>R</span><span>FME</span><span>QGIS</span><span>Spatial econ</span></div>
+            <a class="more" href="projects/rent-transit.html">View project →</a>
+          </div>
+        </div>
+        <div class="card">
+          <img src="images/drc-deforestation.png" alt="Land cover change map of the DRC">
+          <div class="body">
+            <h3>Deforestation in the DRC, 2015–2025</h3>
+            <p>Land cover classification and change detection from satellite imagery.</p>
+            <div class="tags"><span>Remote sensing</span><span>ENVI</span></div>
+            <a class="more" href="projects/drc-deforestation.html">View project →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/boston-flood.png" alt="Flood hazard map of Greater Boston">
+          <div class="body">
+            <h3>Greater Boston Flood Hazard</h3>
+            <p>Automated flood hazard mapping workflow built with ArcPy.</p>
+            <div class="tags"><span>ArcPy</span><span>Automation</span></div>
+            <a class="more" href="projects/boston-flood.html">View project →</a>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+
+    <section>
+      <h2>Tools</h2>
+      <div class="skills">
+        <span>ArcGIS Pro</span>
+        <span>QGIS</span>
+        <span>Python / ArcPy</span>
+        <span>R</span>
+        <span>JavaScript / Leaflet</span>
+        <span>ENVI</span>
+        <span>FME</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Bianca [Last Name]</div>
+  </footer>
+
+</body>
+</html>
